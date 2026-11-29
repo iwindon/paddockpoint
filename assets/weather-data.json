@@ -1,10 +1,10 @@
 {
   "source": "ambient-weather-network",
-  "generatedAt": "2026-11-29T07:54:01.885913+00:00",
+  "generatedAt": "2026-11-29T08:13:26.738294+00:00",
   "weather": {
     "stationName": "Turtle",
-    "tempf": 38.8,
-    "humidity": 85,
+    "tempf": 37.9,
+    "humidity": 86,
     "windspeedmph": 0,
     "dailyrainin": 0,
     "monthlyrainin": 1.49,
@@ -17,7 +17,7 @@
     "soilSensors": {
       "soilhum3": 61
     },
-    "baromrelin": 29.205,
-    "lastUpdated": 1795938780000
+    "baromrelin": 29.202,
+    "lastUpdated": 1795939980000
   }
 }
