@@ -977,3 +977,102 @@ footer {
 .payment-box h3 {
     color: #8a5a00;
 }
+
+.rental-amendment-announcement {
+    background: #fff4d6;
+    border: 2px solid #d18b00;
+    border-left-width: 8px;
+    border-radius: 8px;
+    padding: 18px 20px;
+    margin-bottom: 24px;
+}
+
+.rental-amendment-announcement h2 {
+    margin: 0 0 10px;
+    color: #7a4b00;
+}
+
+.rental-amendment-announcement p {
+    margin: 0 0 12px;
+    color: #3f3421;
+    line-height: 1.6;
+}
+
+.rental-amendment-announcement .rental-amendment-eyebrow {
+    margin-bottom: 6px;
+    color: #7a4b00;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.rental-amendment-link {
+    display: inline-block;
+    border-radius: 6px;
+    background: #7a4b00;
+    color: #fff;
+    font-weight: 700;
+    padding: 10px 14px;
+    text-decoration: none;
+}
+
+.rental-amendment-link:hover,
+.rental-amendment-link:focus {
+    background: #603a00;
+    text-decoration: underline;
+}
+
+.rental-amendment-page > h2 {
+    margin-top: 0;
+}
+
+.rental-amendment-section,
+.rental-amendment-form {
+    border: 1px solid #d8e2d3;
+    border-radius: 8px;
+    background: #f9fcf7;
+    padding: 18px;
+    margin-bottom: 18px;
+}
+
+.rental-amendment-section h3,
+.rental-amendment-form h3 {
+    margin-top: 0;
+    color: #355e2e;
+}
+
+.rental-amendment-section p,
+.rental-amendment-section li,
+.rental-amendment-form p {
+    line-height: 1.6;
+}
+
+.rental-amendment-section ul {
+    padding-left: 22px;
+}
+
+.rental-amendment-section li {
+    margin-bottom: 8px;
+}
+
+.rental-amendment-section li:last-child {
+    margin-bottom: 0;
+}
+
+.rental-amendment-notice {
+    border-left: 4px solid #d18b00;
+    padding: 10px 12px;
+    background: #fff4d6;
+}
+
+.rental-amendment-form iframe {
+    display: block;
+    width: 100%;
+    min-height: 1400px;
+    border: 0;
+}
+
+.rental-amendment-form-fallback {
+    margin-bottom: 0;
+}
